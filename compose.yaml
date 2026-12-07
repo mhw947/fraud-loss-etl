@@ -27,6 +27,7 @@ x-airflow-common: &airflow-common
     - ./dags:/opt/airflow/dags:ro
     - ./src:/opt/airflow/src:ro
     - ./tests:/opt/airflow/tests:ro
+    - ./data:/opt/airflow/data:ro
     - airflow-logs:/opt/airflow/logs
 
 services:
