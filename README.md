@@ -189,6 +189,23 @@ The pytest check validates DAG parsing and basic configuration.
 It does not execute the task or verify database connectivity.
 Use the manual DAG run for that verification.
 
+## Ingestion verification
+
+Verified locally using the first 10,000 PaySim records:
+
+- First load: 10,000 rows committed.
+- Total loader elapsed time: 0.77 seconds.
+- Repeated load: skipped; no additional rows inserted.
+- Database count: 10,000 rows, with source record numbers 1–10,000.
+- File metadata row count matched the transaction count.
+
+Sample SHA-256:
+94c7051bc509df090e40fc43c47a3c4011f6b8ad15aad28a6bcd58d091f039a3
+
+The sample contains the first 10,000 records and is used for ingestion
+verification. It is not a representative random sample.
+The timing is a single local observation, not a benchmark.
+
 ## Stop and restart
 
 Stop services while keeping containers and data:
