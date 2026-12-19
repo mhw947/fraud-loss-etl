@@ -1,0 +1,15 @@
+{
+  "sampling_algorithm": "reservoir-v1",
+  "seed": 42,
+  "sample_size": 10000,
+  "source_filename": "PS_20174392719_1491204439457_log.csv",
+  "source_sha256": "16910f90577b0d981bf8ff289714510bb89bc71bff7d3f220f024e287e4eea6b",
+  "sample_sha256": "80e25855b53cb5024e628bd36d0f34fc38106c6a6de0f4c7c0430c6fbd473cc8",
+  "simulation_start": "2025-01-01T00:00:00+00:00",
+  "time_mapping": "simulation_start + step hours",
+  "transaction_id_rule": "sha256(paysim:v1:<source_sha256>:<source_row_number>)",
+  "fraud_count": 11,
+  "fraud_rate": 0.0011,
+  "min_step": 1,
+  "max_step": 717
+}
